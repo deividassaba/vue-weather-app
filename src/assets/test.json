@@ -1,0 +1,4 @@
+[
+ {"country":"LT","city":"Vilnius","temperature":276.52,"humidity":96,"wind_speed":3.09,"pressure":1021,"sunrise":1764829372,"sunset":1764856540,"weather":"Drizzle"},
+ {"country":"LT","city":"Kaunas","temperature":275.25,"humidity":100,"wind_speed":1.54,"pressure":1020,"sunrise":1764829776,"sunset":1764856799,"weather":"Clouds"}
+]
