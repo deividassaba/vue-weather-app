@@ -17,7 +17,9 @@ npm run dev
 ```sh
 npm run build
 ```
+```sh
 http-server /dist
+```
 
 http://localhost:8080/
 

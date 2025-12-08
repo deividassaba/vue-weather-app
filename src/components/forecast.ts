@@ -3,7 +3,7 @@ import { SearchData, WeatherDataType } from "../types";
 
 const API_KEY="23100bd582ec1d90fd814973d3a4103a";
 const API_URL="https://api.openweathermap.org/data/2.5/weather";
-export async function getForecasts(searchList : Array<SearchData>,itemsPerPage : number,page : number,filter? : SearchData | null){
+export async function getForecasts(searchList : Array<SearchData>,itemsPerPage : number,page : number,filter? : {search: string,value: string} | null){
     let totalList : Array<WeatherDataType> = []; 
     let totalPages=0;
     const useAPI = true;
@@ -25,9 +25,8 @@ export async function getForecasts(searchList : Array<SearchData>,itemsPerPage :
     }
     const filteredList : Array<WeatherDataType> = [];
     if(filter && filter.value!=""){
-        if(filter.search == "city_name") filter.search="city";
         totalList.forEach(element => {
-        if(element[filter.search] == filter.value){
+        if(element[filter.search].match(filter.value)){
             filteredList.push(element);
         }
         
